@@ -1,97 +1,73 @@
-# Hi, I'm John McGrath!
+# Hi, I'm John-Paul McGrath
 
-## From Optimizing Supply Chains to Building Data Solutions
+## Data & BI Analyst: Commercial Insights, Forecasting and Automation
 
-I spent 7 years in supply chain operations learning one truth: good data drives good decisions. Bad data costs money.
+I'm a Data and BI analyst with 3+ years of commercial and reporting experience. Before that I spent about 7 years in retail and supply chain operations, learning one truth: good data drives good decisions. Bad data costs money.
 
-Now I'm building the technical skills to turn messy business problems into clean analytics solutions.
+I own the analytics pipeline end to end, from SQL databases and Power BI dataflows and models to dashboards and Python automation.
 
 ---
 
-## Quick Wins
+## Experience
 
-**Dunnes Stores (2023-2025)**  
-Reduced waste 18% across 100+ locations by fixing demand forecasting models. Automated reporting processes, cut manual work by 30%. Power BI became my favorite tool.
+**CPM Ireland (Oct 2025 to present), Retail Insights & Data Analyst**  
+Analytics for 10+ FMCG, telecoms and utilities clients. Built a Streamlit tool that turned a day-and-a-half weekly client report into about 10 minutes of review. Own the reporting pipeline: SQL Server and Azure SQL, Power BI dataflows, semantic models and DAX.
 
-**AFM Facilities (2025)**  
-Managed €2M+ procurement budget. Negotiated supplier deals. Built compliance frameworks. Led a team of 4.
+**Dunnes Stores (Apr 2023 to Sep 2025), Store Demand Analyst**  
+Reduced waste by 18% across 100+ locations through better forecasting and reporting. Led a systems implementation that improved reporting efficiency by 30%. Built a Power BI dashboard for the convenience department.
 
-**Lidl (2018-2023)**  
-Cut waste 15% through better inventory forecasting. Learned retail operations inside out.
+**Lidl (May 2018 to Apr 2023), Deputy Store Manager**  
+Cut waste by 15% using stock forecasting and ordering data.
 
 ---
 
 ## What I Build With
 
-**Data Tools:**
-- Power BI (advanced, used daily at Dunnes)
-- SQL (databases, queries, optimization)
-- Python (Pandas, NumPy, data analysis)
-- Excel and VBA (automation, complex models)
-- Tableau (learning through masters program)
+**Data and analytics:**
+- Power BI (DAX, data modelling, Power Query and dataflows)
+- SQL (SQL Server, Azure SQL)
+- Python (pandas, scikit-learn, LightGBM, SHAP, Streamlit)
+- Tableau, Advanced Excel and VBA
 
-**Supply Chain Systems:**
+**Systems:**
 - Oracle EDW
-- Clik ERP
-- Demand forecasting platforms
-- Inventory optimization tools
+- Microsoft Dynamics
+- ERP and inventory management systems
 
-**Side Projects:**
-- Git/GitHub
+**Outside work:**
+- Git and GitHub
 - Smart home automation with custom IoT integrations
-- Process automation scripts
 
 ---
 
-## Learning Path
+## Education and certifications
 
-**Recent wins:**
+- Postgraduate Diploma in Supply Chain Analytics, Atlantic Technological University, First Class Honours (Oct 2026). MSc dissertation on explainable demand forecasting (LightGBM, SHAP) due Jan 2027
+- Level 7 Diploma in Applied Software Development, CCT College Dublin (2024-2025)
+- Level 7 Certificate in Computer Science, Coláiste Dhulaigh (2020)
 - Google Advanced Data Analytics Professional Certificate (2024)
-- IBM Python for Data Science (Nov 2025)
-- IBM SQL and Relational Databases (Nov 2025)
-- IBM AI Fundamentals (Nov 2025)
-
-**Currently studying:**
-- Masters in Supply Chain Analytics (2025-2026)
-- Microsoft PL-300 Power BI certification (Target: May 2026)
-
-**Previous education:**
-- Level 7 Diploma in Applied Software Development (2024-2025)
-- Level 7 Certificate in Computer Science (2020)
+- IBM SkillsBuild badges: Python for Data Science, Data Analysis with Python, Data Visualization with Python, AI Fundamentals (2025)
+- Anthropic Academy courses (2026)
 
 ---
 
-## Right Now
+## Projects
 
-Building a portfolio of BI projects that combine supply chain knowledge with data science skills. No generic tutorials. Real business problems with messy data.
-
-**Next 6 months:**
-- 4 portfolio projects (supply chain analytics focus)
-- Microsoft PL-300 certified
-- Ready to interview for BI Developer roles
-
-**By 2027:**
-- Transition from BI Developer to Data Scientist
+- [supply-chain-analytics](https://github.com/ItsTheBravo/supply-chain-analytics): late-delivery prediction on 180k+ orders, with a PostgreSQL schema, Python ETL, machine learning notebooks and a Tableau dashboard.
 
 ---
 
-## Why Supply Chain Plus Data Science
+## Why Supply Chain Plus Data
 
-Most data analysts learn tools but lack domain knowledge. Most supply chain people understand the business but lack technical depth.
+Most data analysts learn tools but lack domain knowledge. Most supply chain people understand the business but lack technical depth. I work across both.
 
-I'm building both.
-
-When you understand demand forecasting, inventory turns, and supplier lead times, you ask better questions. When you know Python, SQL, and Power BI, you answer them faster.
+When you understand demand forecasting, inventory turns and supplier lead times, you ask better questions. When you know Python, SQL and Power BI, you answer them faster.
 
 ---
 
 ## After Work
 
-Technology enthusiast who maintains a smart home automation platform. Custom IoT integrations. Process optimization for fun.
-
-Podcast listener (supply chain, analytics, tech).
-
-Gamer who enjoys optimization challenges. Yes, I min-max everything.
+Technology enthusiast who maintains a smart home automation platform. Podcast listener (supply chain, analytics, tech). Gamer who enjoys optimisation challenges.
 
 ---
 
@@ -100,7 +76,3 @@ Gamer who enjoys optimization challenges. Yes, I min-max everything.
 - **LinkedIn:** https://www.linkedin.com/in/johnpmcgrath98/
 - **Email:** johnpmcgrath1996@gmail.com
 - **Location:** Dublin, Ireland
-
----
-
-*Building skills. Solving problems. Documenting progress.*
