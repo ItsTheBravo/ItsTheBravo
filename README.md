@@ -1,10 +1,31 @@
 # Hi, I'm John-Paul McGrath
 
-## Data & BI Analyst: Commercial Insights, Forecasting and Automation
+## AI & Automation Engineer, Data & BI Analyst
 
-I'm a Data and BI analyst with 3+ years of commercial and reporting experience. Before that I spent about 7 years in retail and supply chain operations, learning one truth: good data drives good decisions. Bad data costs money.
+I build automation and AI tools that run in production and say when they are wrong. At CPM Ireland I put a field-rep assistant live with real users, built a release-blocked weekly reporting pipeline, and moved Power BI work into version-controlled code. Before that, 3+ years in retail analytics and about 7 years in retail operations.
 
-I own the analytics pipeline end to end, from SQL databases and Power BI dataflows and models to dashboards and Python automation.
+**What that looks like in practice:** deterministic answers where the numbers must be exact, a language model only where wording helps and a guard checks it, tests and CI on everything, and a build that stops rather than publishes a wrong figure.
+
+---
+
+## Featured work
+
+Anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic). Published with my employer's permission.
+
+| Project | What it shows |
+|---|---|
+| [**rep-brief-agent**](https://github.com/ItsTheBravo/rep-brief-agent) | A field-rep assistant (Copilot Studio, Teams, Power Apps) live with field sales managers. 19 of 21 reps active in the first three weeks, 94% of questions answered instantly, store brief time cut from 7.2 to 0.8 minutes (timed with 5 reps). Deterministic by design, with a golden set and reconciliation gates. |
+| [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). CI green. |
+| [**scorecard-builder**](https://github.com/ItsTheBravo/scorecard-builder) | A scheduled weekly build with release-blocking checks. About 16 hours of manual work a week down to about a minute (timed). |
+| [**kpi-hub**](https://github.com/ItsTheBravo/kpi-hub) | Power BI as code: one schema generates the data build, the TMDL semantic model and the data dictionary. Gated publishing, CI. |
+| [**teddy-office**](https://github.com/ItsTheBravo/teddy-office) | A multi-agent VS Code extension: roles, a review council, budgets, approvals, a tool bridge. |
+| [**scheduled-report-demo**](https://github.com/ItsTheBravo/scheduled-report-demo) | A scheduled GitHub Actions report that runs tests and data checks, and fails loudly instead of publishing a bad number. |
+
+More: [streamlit-scorecard](https://github.com/ItsTheBravo/streamlit-scorecard) (Streamlit app, PDF and PowerPoint export, 270+ tests), [voice-assistant-live](https://github.com/ItsTheBravo/voice-assistant-live) (offline voice assistant), [pbir-report-generator](https://github.com/ItsTheBravo/pbir-report-generator) (Power BI reports as code), [dashboard-audit](https://github.com/ItsTheBravo/dashboard-audit) (read-only Power BI audit), [actions-pdf-render](https://github.com/ItsTheBravo/actions-pdf-render) (CI with a PDF render test).
+
+Analyst side: [supply-chain-analytics](https://github.com/ItsTheBravo/supply-chain-analytics), late-delivery prediction on 180k+ orders (PostgreSQL, Python ETL, machine learning, Tableau).
+
+Built with Claude Code and other AI coding tools, with tests and review on everything shipped.
 
 ---
 
@@ -26,7 +47,9 @@ Cut waste by 15% using stock forecasting and ordering data.
 **Data and analytics:**
 - Power BI (DAX, data modelling, Power Query and dataflows)
 - SQL (SQL Server, Azure SQL)
-- Python (pandas, scikit-learn, LightGBM, SHAP, Streamlit)
+- Python (pandas, scikit-learn, LightGBM, SHAP, Streamlit, pytest)
+- GitHub Actions, Power BI as code (PBIR, TMDL), Copilot Studio, Playwright
+- LLM applications: guardrails, evaluation, retrieval, human-in-the-loop
 - Tableau, Advanced Excel and VBA
 
 **Systems:**
@@ -48,12 +71,6 @@ Cut waste by 15% using stock forecasting and ordering data.
 - Google Advanced Data Analytics Professional Certificate (2024)
 - IBM SkillsBuild badges: Python for Data Science, Data Analysis with Python, Data Visualization with Python, AI Fundamentals (2025)
 - Anthropic Academy courses (2026)
-
----
-
-## Projects
-
-- [supply-chain-analytics](https://github.com/ItsTheBravo/supply-chain-analytics): late-delivery prediction on 180k+ orders, with a PostgreSQL schema, Python ETL, machine learning notebooks and a Tableau dashboard.
 
 ---
 
