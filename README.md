@@ -10,7 +10,7 @@ I build automation and AI tools that run in production and say when they are wro
 
 ## Featured work
 
-Anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic). Published with my employer's permission.
+Most of these are anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic), published with my employer's permission. The demos are built from scratch on invented data.
 
 | Project | What it shows |
 |---|---|
