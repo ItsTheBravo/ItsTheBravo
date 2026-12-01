@@ -2,7 +2,7 @@
 
 ## AI & Automation Engineer, Data & BI Analyst
 
-I build automation and AI tools that run in production and say when they are wrong. At CPM Ireland I put a field-rep assistant live with real users, built a release-blocked weekly reporting pipeline, and moved Power BI work into version-controlled code. Before that, 3+ years in retail analytics and about 7 years in retail operations.
+I build automation and AI tools that run in production and say when they are wrong. At CPM Ireland I put a field-rep assistant live with field sales managers, built a release-blocked weekly reporting pipeline, and moved Power BI work into version-controlled code. Before that, 3+ years in retail analytics and about 7 years in retail operations.
 
 **What that looks like in practice:** deterministic answers where the numbers must be exact, a language model only where wording helps and a guard checks it, tests and CI on everything, and a build that stops rather than publishes a wrong figure.
 
@@ -10,20 +10,14 @@ I build automation and AI tools that run in production and say when they are wro
 
 ## Featured work
 
-Most of these are anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic), published with my employer's permission. The demos are built from scratch on invented data.
-
 | Project | What it shows |
 |---|---|
-| **rep-brief-agent** (being re-published after a scrub) | A field-rep assistant (Copilot Studio, Teams, Power Apps) live with field sales managers. Deterministic by design, with a golden set and reconciliation gates. |
-| [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). CI green. |
-| **scorecard-builder** (being re-published after a scrub) | A scheduled weekly build with release-blocking checks. About 16 hours of manual work a week down to about a minute (timed). |
-| **kpi-hub** (being re-published after a scrub) | Power BI as code: one schema generates the data build, the TMDL semantic model and the data dictionary. Gated publishing, CI. |
-| [**teddy-office**](https://github.com/ItsTheBravo/teddy-office) | A multi-agent VS Code extension: roles, a review council, budgets, approvals, a tool bridge. |
+| [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). Synthetic data, CI green. |
 | [**scheduled-report-demo**](https://github.com/ItsTheBravo/scheduled-report-demo) | A scheduled GitHub Actions report that runs tests and data checks, and fails loudly instead of publishing a bad number. |
+| [**actions-pdf-render**](https://github.com/ItsTheBravo/actions-pdf-render) | CI with a LibreOffice PDF render test and a deck scrubber. |
+| [**supply-chain-analytics**](https://github.com/ItsTheBravo/supply-chain-analytics) | Late-delivery prediction on 180k+ orders: PostgreSQL schema, Python ETL, machine learning notebooks, Tableau dashboard. |
 
-More: [streamlit-scorecard](https://github.com/ItsTheBravo/streamlit-scorecard) (Streamlit app, PDF and PowerPoint export, 270+ tests), [voice-assistant-live](https://github.com/ItsTheBravo/voice-assistant-live) (offline voice assistant), [pbir-report-generator](https://github.com/ItsTheBravo/pbir-report-generator) (Power BI reports as code), [dashboard-audit](https://github.com/ItsTheBravo/dashboard-audit) (read-only Power BI audit), [actions-pdf-render](https://github.com/ItsTheBravo/actions-pdf-render) (CI with a PDF render test).
-
-Analyst side: [supply-chain-analytics](https://github.com/ItsTheBravo/supply-chain-analytics), late-delivery prediction on 180k+ orders (PostgreSQL, Python ETL, machine learning, Tableau).
+**Work projects, being re-published (anonymised, with my employer's permission):** a field-rep assistant (Copilot Studio, Teams, Power Apps) live with field sales managers, a scheduled weekly scorecard build with release-blocking checks, Power BI as code (PBIR, TMDL), a multi-agent VS Code extension, and a Streamlit scorecard app. They return as public repos shortly; ask me for a walkthrough in the meantime.
 
 Built with Claude Code and other AI coding tools, with tests and review on everything shipped.
 
