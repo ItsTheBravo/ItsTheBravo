@@ -14,10 +14,10 @@ Most of these are anonymised copies of real work projects (client, retailer and 
 
 | Project | What it shows |
 |---|---|
-| [**rep-brief-agent**](https://github.com/ItsTheBravo/rep-brief-agent) | A field-rep assistant (Copilot Studio, Teams, Power Apps) live with field sales managers. 19 of 21 reps active in the first three weeks, 94% of questions answered instantly, store brief time cut from 7.2 to 0.8 minutes (timed with 5 reps). Deterministic by design, with a golden set and reconciliation gates. |
+| **rep-brief-agent** (being re-published after a scrub) | A field-rep assistant (Copilot Studio, Teams, Power Apps) live with field sales managers. Deterministic by design, with a golden set and reconciliation gates. |
 | [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). CI green. |
-| [**scorecard-builder**](https://github.com/ItsTheBravo/scorecard-builder) | A scheduled weekly build with release-blocking checks. About 16 hours of manual work a week down to about a minute (timed). |
-| [**kpi-hub**](https://github.com/ItsTheBravo/kpi-hub) | Power BI as code: one schema generates the data build, the TMDL semantic model and the data dictionary. Gated publishing, CI. |
+| **scorecard-builder** (being re-published after a scrub) | A scheduled weekly build with release-blocking checks. About 16 hours of manual work a week down to about a minute (timed). |
+| **kpi-hub** (being re-published after a scrub) | Power BI as code: one schema generates the data build, the TMDL semantic model and the data dictionary. Gated publishing, CI. |
 | [**teddy-office**](https://github.com/ItsTheBravo/teddy-office) | A multi-agent VS Code extension: roles, a review council, budgets, approvals, a tool bridge. |
 | [**scheduled-report-demo**](https://github.com/ItsTheBravo/scheduled-report-demo) | A scheduled GitHub Actions report that runs tests and data checks, and fails loudly instead of publishing a bad number. |
 
