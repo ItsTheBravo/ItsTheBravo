@@ -10,14 +10,21 @@ I build automation and AI tools that run in production and say when they are wro
 
 ## Featured work
 
+Most of these are anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic), published with my employer's permission. The demos are built from scratch on invented data.
+
 | Project | What it shows |
 |---|---|
-| [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). Synthetic data, CI green. |
+| [**rep-brief-agent**](https://github.com/ItsTheBravo/rep-brief-agent) | A field-rep assistant (Copilot Studio, Teams, Power Apps), live with field sales managers. Deterministic by design, with a 100-input evaluation and reconciliation gates. |
+| [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). |
+| [**scorecard-builder**](https://github.com/ItsTheBravo/scorecard-builder) | A scheduled weekly build with release-blocking checks, a runbook, and about 16 hours of manual work a week down to about a minute (timed). |
 | [**scheduled-report-demo**](https://github.com/ItsTheBravo/scheduled-report-demo) | A scheduled GitHub Actions report that runs tests and data checks, and fails loudly instead of publishing a bad number. |
-| [**actions-pdf-render**](https://github.com/ItsTheBravo/actions-pdf-render) | CI with a LibreOffice PDF render test and a deck scrubber. |
-| [**supply-chain-analytics**](https://github.com/ItsTheBravo/supply-chain-analytics) | Late-delivery prediction on 180k+ orders: PostgreSQL schema, Python ETL, machine learning notebooks, Tableau dashboard. |
+| [**report-export-runner**](https://github.com/ItsTheBravo/report-export-runner) | Browser automation (Playwright) with retries, waits, safe reruns and a run log. |
+| [**automation-playbook**](https://github.com/ItsTheBravo/automation-playbook) | How I run automation: register, ROI with real figures only, intake scoring, decision records, runbook and roadmap templates. |
+| [**teddy-office**](https://github.com/ItsTheBravo/teddy-office) | A multi-agent VS Code extension: roles, a review council, budgets, approvals, a tool bridge. |
 
-**Work projects, being re-published (anonymised, with my employer's permission):** a field-rep assistant (Copilot Studio, Teams, Power Apps) live with field sales managers, a scheduled weekly scorecard build with release-blocking checks, Power BI as code (PBIR, TMDL), a multi-agent VS Code extension, and a Streamlit scorecard app. They return as public repos shortly; ask me for a walkthrough in the meantime.
+More: [streamlit-scorecard](https://github.com/ItsTheBravo/streamlit-scorecard) (Streamlit app, PDF and PowerPoint export, 270+ tests), [voice-assistant-live](https://github.com/ItsTheBravo/voice-assistant-live) (offline voice assistant), [pbir-report-generator](https://github.com/ItsTheBravo/pbir-report-generator) (Power BI reports as code), [dashboard-audit](https://github.com/ItsTheBravo/dashboard-audit) (read-only Power BI audit), [weekly-report-builder](https://github.com/ItsTheBravo/weekly-report-builder) (Streamlit report demo), [actions-pdf-render](https://github.com/ItsTheBravo/actions-pdf-render) (CI with a PDF render test).
+
+Analyst side: [supply-chain-analytics](https://github.com/ItsTheBravo/supply-chain-analytics) (late-delivery prediction on 180k+ orders, PostgreSQL, Python ETL, machine learning, Tableau) and [analyst-showcase](https://github.com/ItsTheBravo/analyst-showcase) (test-versus-control analysis with confidence intervals, annotated SQL).
 
 Built with Claude Code and other AI coding tools, with tests and review on everything shipped.
 
