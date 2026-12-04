@@ -1,8 +1,8 @@
 # Hi, I'm John-Paul McGrath
 
-## AI & Automation Engineer, Data & BI Analyst
+## Retail Insights & Data Analyst, building AI and automation
 
-I build automation and AI tools that run in production and say when they are wrong. At CPM Ireland I put a field-rep assistant live with field sales managers, built a release-blocked weekly reporting pipeline, and moved Power BI work into version-controlled code. Before that, 3+ years in retail analytics and about 7 years in retail operations.
+I build automation and AI tools that run in production and say when they are wrong. At CPM Ireland I built a field-rep assistant for 21 field reps across two client teams (in testing), a release-blocked weekly reporting pipeline, and moved Power BI work into version-controlled code. Before that, 3+ years in retail analytics and about 7 years in retail operations.
 
 **What that looks like in practice:** deterministic answers where the numbers must be exact, a language model only where wording helps and a guard checks it, tests and CI on everything, and a build that stops rather than publishes a wrong figure.
 
@@ -14,7 +14,7 @@ Most of these are anonymised copies of real work projects (client, retailer and 
 
 | Project | What it shows |
 |---|---|
-| [**rep-brief-agent**](https://github.com/ItsTheBravo/rep-brief-agent) | A field-rep assistant (Copilot Studio, Teams, Power Apps), live with field sales managers. Deterministic by design, with a 100-input evaluation and reconciliation gates. |
+| [**rep-brief-agent**](https://github.com/ItsTheBravo/rep-brief-agent) | A field-rep assistant (Copilot Studio, Teams, Power Apps), built for 21 field reps across two client teams and in testing. Deterministic by design, with a 100-input evaluation and reconciliation gates. |
 | [**grounded-answer-demo**](https://github.com/ItsTheBravo/grounded-answer-demo) | Using an LLM safely: retrieval, an output guard, one retry then a fixed fallback, a 68-case evaluation, human approvals, cost logging. RAG with citations (TF-IDF baseline, embedder pluggable). |
 | [**scorecard-builder**](https://github.com/ItsTheBravo/scorecard-builder) | A scheduled weekly build with release-blocking checks, a runbook, and about 16 hours of manual work a week down to about a minute (timed). |
 | [**scheduled-report-demo**](https://github.com/ItsTheBravo/scheduled-report-demo) | A scheduled GitHub Actions report that runs tests and data checks, and fails loudly instead of publishing a bad number. |
