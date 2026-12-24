@@ -10,7 +10,7 @@ I build automation and AI tools that run in production and say when they are wro
 
 ## Featured work
 
-Most of these are anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic), published with my employer's permission. The demos are built from scratch on invented data.
+Some of these are anonymised copies of real work projects (client, retailer and people names are placeholders, data is synthetic), published with my employer's permission. The demos are built from scratch on invented or open data.
 
 | Project | What it shows |
 |---|---|
@@ -24,6 +24,9 @@ Most of these are anonymised copies of real work projects (client, retailer and 
 | [**report-export-runner**](https://github.com/ItsTheBravo/report-export-runner) | Browser automation (Playwright) with retries, waits, safe reruns and a run log. |
 | [**automation-playbook**](https://github.com/ItsTheBravo/automation-playbook) | How I run automation: register, ROI with real figures only, intake scoring, decision records, runbook and roadmap templates. |
 | [**teddy-office**](https://github.com/ItsTheBravo/teddy-office) | A multi-agent VS Code extension: roles, a review council, budgets, approvals, a tool bridge. |
+| [**dublin-bikes-lakehouse**](https://github.com/ItsTheBravo/dublin-bikes-lakehouse) | Which bike stations let commuters down? 7.1 million open readings on Databricks (PySpark, Delta Lake), with the main table worked out again in DuckDB: all 2,552 figures match. |
+| [**cso-grocery-inflation-dbt**](https://github.com/ItsTheBravo/cso-grocery-inflation-dbt) | Which foods rose fastest in price, and did sales move with them? dbt Core and DuckDB on open CSO data, with 92 tests that caught all 33 mistakes planted on purpose. |
+| [**irish-grid-airflow-pipeline**](https://github.com/ItsTheBravo/irish-grid-airflow-pipeline) | Airflow 3 and PostgreSQL on Docker. A bad day of electricity data is stopped, raises an alert and can be rerun on its own. CI breaks two of the 90 days on every push to prove it. |
 
 More: [lowcode-flow-export](https://github.com/ItsTheBravo/lowcode-flow-export) (Power Automate flow and Copilot Studio topic as code), [assistant-usage-dashboard](https://github.com/ItsTheBravo/assistant-usage-dashboard) (usage and cost dashboard on synthetic logs), [streamlit-scorecard](https://github.com/ItsTheBravo/streamlit-scorecard) (Streamlit app, PDF and PowerPoint export, 270+ tests), [voice-assistant-live](https://github.com/ItsTheBravo/voice-assistant-live) (offline voice assistant), [pbir-report-generator](https://github.com/ItsTheBravo/pbir-report-generator) (Power BI reports as code), [dashboard-audit](https://github.com/ItsTheBravo/dashboard-audit) (read-only Power BI audit), [weekly-report-builder](https://github.com/ItsTheBravo/weekly-report-builder) (Streamlit report demo), [actions-pdf-render](https://github.com/ItsTheBravo/actions-pdf-render) (CI with a PDF render test).
 
@@ -53,6 +56,7 @@ Cut waste by 15% using stock forecasting and ordering data.
 - SQL (SQL Server, Azure SQL)
 - Python (pandas, scikit-learn, LightGBM, SHAP, Streamlit, pytest)
 - GitHub Actions, Power BI as code (PBIR, TMDL), Copilot Studio, Playwright
+- Data engineering: PySpark and Delta Lake on Databricks, dbt, DuckDB, Airflow, Docker, PostgreSQL
 - LLM applications: guardrails, evaluation, retrieval, human-in-the-loop
 - Tableau, Advanced Excel and VBA
 
